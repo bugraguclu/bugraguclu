@@ -2,7 +2,7 @@
 
 > “The best way to predict the future is to invent it.” — Alan Kay
 
-Applied AI builder and Industrial Engineering graduate of Galatasaray University (January 2027), available full-time from January 2027. Builds tool-calling LLM agents. Combines an engineering and business background to build agentic AI applications and LLM-driven pipelines and automate manual processes. The Business Administration double major continues part-time.
+Applied AI builder and Industrial Engineering graduate of Galatasaray University (January 2027), available full-time from January 2027. Combines an engineering and business background to build agentic AI applications and LLM-driven pipelines and automate manual processes. The Business Administration double major continues part-time.
 
 Passionate about building scalable AI-driven project architectures and orchestrating end-to-end AI workflow automations to optimize complex business processes.
 My goal is to bring the systems-design thinking of industrial engineering together with the sector knowledge of business, and apply both to AI.
@@ -38,8 +38,8 @@ Istanbul, Turkey
 
 | Project | Description                                                                                                                                                                                                   | Stack |
 | :--- |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------| :--- |
-| [**Diet Tracking App**](https://github.com/bugraguclu/diet-tracking-app) · [yemek-takibi.duckdns.org](https://yemek-takibi.duckdns.org) | Turkish nutrition tracker built around an agentic AI coach: a tool-calling LLM agent with 28 tools that logs and edits meals, sets goals, and runs scheduled tasks; every change the agent makes can be undone, and code-level guardrails produced 0 false action claims in 252 live-model test steps. Calorie values are grounded in a Turkish meal parser and a 477-food database: on 40 held-out meals, median calorie error fell from 12.7% (base model) to 4.9%. Built a 245-photo benchmark of real Turkish plates for the photo-to-meal pipeline: versus the base vision model, mean calorie error fell from 38% to 30%, and 87% of calories now trace to a database record, not a model guess. | Python · Django · PostgreSQL · React · NVIDIA NIM · Docker · Oracle Cloud |
-| [**BIST Analysis Platform**](https://github.com/bugraguclu/hisse-analizi-dashboard) · [hisse-analizi.duckdns.org](https://hisse-analizi.duckdns.org) | Borsa Istanbul analysis platform with a source-citing AI assistant: a tool-calling LLM agent (NVIDIA Nemotron 3 Ultra, 550B) that answers only from the platform's own data through 14 tools (prices, KAP filings, financial statements, ratios, macro), cites a numbered source for every factual claim, and responds in Turkish, English and French. Code-level guardrails refuse investment-advice requests and sanitize third-party filing and news text against prompt injection and fake citations. | Python · FastAPI · PostgreSQL · Next.js · Docker |
+| [**Diet Tracking App**](https://github.com/bugraguclu/diet-tracking-app) · [yemek-takibi.duckdns.org](https://yemek-takibi.duckdns.org) | Turkish nutrition tracker built around an agentic AI coach: a tool-calling LLM agent with 28 tools that logs and edits meals, sets goals, and runs scheduled tasks; every change the agent makes can be undone, and code-level guardrails produced 0 false action claims in 252 live-model test steps. Calorie values are grounded in a Turkish meal parser and a 477-food database: on 40 held-out meals, median calorie error fell from 12.7% (base model) to 4.9%. Built a 245-photo benchmark of real Turkish plates for the photo-to-meal pipeline: versus the base vision model, mean calorie error fell from 38% to 30%, and 87% of calories now trace to a database record, not a model guess. | Python · Django · PostgreSQL · React · AI Agents · NLP · NVIDIA NIM · Docker · Oracle Cloud |
+| [**BIST Analysis Platform**](https://github.com/bugraguclu/hisse-analizi-dashboard) · [hisse-analizi.duckdns.org](https://hisse-analizi.duckdns.org) | Borsa Istanbul analysis platform with a source-citing AI assistant: a tool-calling LLM agent (NVIDIA Nemotron 3 Ultra, 550B) that answers only from the platform's own data through 14 tools (prices, KAP filings, financial statements, ratios, macro), cites a numbered source for every factual claim, and responds in Turkish, English and French. Code-level guardrails refuse investment-advice requests and sanitize third-party filing and news text against prompt injection and fake citations. | Python · FastAPI · PostgreSQL · Next.js · AI Agents · RAG · Chatbots · Docker |
 | [**TUS Medical Exam Flashcard App**](https://github.com/bugraguclu/tus-flashcard-app) · [tusankim.vercel.app](https://tusankim.vercel.app) | Cross-platform flashcard application for medical exam preparation, currently preparing for launch. | React Native · Expo · TypeScript · SQLite |
 | **Self-Hosted AI Agent Platform** | Private AI-agent deployment on AWS behind a Tailscale mesh VPN, with Telegram routing for multimodal workflows. | AWS · Tailscale · OpenClaw · Telegram API |
 | [**n8n AI News Digest**](https://github.com/bugraguclu/n8n-ai-daily-news-reporter) | Daily workflow that pulls seven news RSS feeds, applies deterministic quality filters, uses Gemini to rank and summarize news, validates model output, and emails a resilient Turkish HTML digest. | n8n · Gemini API · JavaScript · SMTP |
@@ -119,7 +119,11 @@ Completed a 14-week program covering Excel modeling, algorithmic thinking, and e
 
 **AI & Automation**
 
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-5A2D82?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-5A2D82?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-2F6F4E?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-8A4B08?style=flat-square)
+![Chatbots](https://img.shields.io/badge/Chatbots-1F5FAD?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-0E7C86?style=flat-square)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![LLM APIs](https://img.shields.io/badge/LLM_APIs-412991?style=flat-square&logo=openai&logoColor=white)
